@@ -6,9 +6,9 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 
+    repoURL: https://github.com/hodizoubi/gitops
     targetRevision: HEAD
-    path: guestbook
+    path: applications/manifest1.yml
   destination:
     server: https://kubernetes.default.svc
     namespace: default
